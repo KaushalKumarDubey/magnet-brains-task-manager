@@ -1,0 +1,101 @@
+.dashboard {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 24px 20px 40px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: #f5f5f5;
+  background: #111;
+  border-radius: 12px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6);
+}
+
+.dashboard h2 {
+  text-align: left;
+  margin: 0 0 20px;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-card {
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+  transition:
+    transform 0.1s ease,
+    box-shadow 0.15s ease,
+    background 0.15s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+.task-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.65);
+  background: #232323;
+}
+
+.task-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #ffffff;
+}
+
+.task-meta {
+  font-size: 13px;
+  color: #c7c7c7;
+  line-height: 1.5;
+}
+
+.no-tasks,
+.loading {
+  text-align: center;
+  color: #dddddd;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+.status-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: #43a047;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition:
+    background 0.15s ease,
+    transform 0.1s ease;
+}
+
+.status-btn:hover {
+  background-color: #2e7d32;
+  transform: translateY(-1px);
+}
+
+.priority-high {
+  border-left: 5px solid #ff5252;
+}
+
+.priority-medium {
+  border-left: 5px solid #ffca28;
+}
+
+.priority-low {
+  border-left: 5px solid #66bb6a;
+}
